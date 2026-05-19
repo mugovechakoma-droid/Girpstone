@@ -1,0 +1,3 @@
+## 2024-05-19 - Add attributes to inputs and links
+**Learning:** Found that some inputs use only placeholders and lack standard accessible attributes (`aria-label`, `name`, `required`) and decorative icons used as standalone actionable elements (e.g. WhatsApp button) omit explicit labels and context (`aria-hidden="true"`). Also anchor links referencing external links should use `rel="noopener noreferrer"`.
+**Action:** When adding attributes to forms, make sure to add `aria-label`, `name`, and `required` explicitly. Standalone icon links must explicitly include an `aria-label` and have their icon explicitly hidden using `aria-hidden="true"`. Also, external links should use `rel="noopener noreferrer"` for security.
