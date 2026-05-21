@@ -1,0 +1,3 @@
+## 2024-05-21 - Added Accessibility Attributes to Forms and Links
+**Learning:** Found multiple instances where form inputs relied solely on `placeholder` attributes, lacking semantic `name`, `aria-label`, and `required` attributes. Also found an icon-only external link missing `aria-label`, `rel="noopener noreferrer"`, and `aria-hidden` on its decorative icon.
+**Action:** When adding or modifying forms in this repository, always ensure explicit `name`, `aria-label`, and `required` attributes are included. When using icon-only links that open in new tabs, apply `aria-label`, `rel="noopener noreferrer"`, and hide the inner icon using `aria-hidden="true"`.
