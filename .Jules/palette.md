@@ -1,0 +1,3 @@
+## 2024-03-24 - Standalone Icon Link Accessibility
+**Learning:** Standalone icons acting as links or buttons (like floating action buttons) are frequently missing `aria-label` attributes for screen readers. Furthermore, the icon element itself (e.g., FontAwesome `<i>` tags) can sometimes be redundantly announced if not explicitly hidden.
+**Action:** When adding or fixing standalone icon links/buttons, ensure the parent `<a href="...">` or `<button>` has a clear `aria-label`, and the inner `<i>` icon element has `aria-hidden="true"`. Also, ensure `target="_blank"` links include `rel="noopener noreferrer"`.
