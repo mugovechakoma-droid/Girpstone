@@ -1,0 +1,3 @@
+## 2024-05-18 - Form Accessibility Pattern
+**Learning:** Found a recurring pattern in base HTML templates where form inputs relied entirely on `placeholder` text for labels, missing critical attributes like `aria-label`, `name`, and `required`. This not only created an inaccessible experience for screen readers, but also actively broke third-party form submission endpoints like formsubmit.co which demand the `name` attribute.
+**Action:** When working on this codebase, always ensure `<input>` and `<textarea>` elements get a corresponding `aria-label` (if visual labels aren't possible) and a `name` attribute to satisfy both semantic HTML standards and backend form processing.
