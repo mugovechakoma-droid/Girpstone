@@ -1,0 +1,3 @@
+## 2026-05-26 - Form Accessibility and Functionality Attributes
+**Learning:** HTML forms throughout the site rely entirely on `placeholder` attributes for labeling, completely missing `aria-label`, `name`, and `required` attributes. This breaks accessibility for screen reader users (as placeholders are not accessible labels) and breaks functionality for services like formsubmit.co which depend on the `name` attribute.
+**Action:** Always verify form inputs have explicit `aria-label` (or associated `<label>`), `name`, and `required` attributes added whenever a form relies solely on visual placeholders.
