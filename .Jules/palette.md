@@ -1,0 +1,3 @@
+## 2026-05-28 - Missing Form Attributes
+**Learning:** The base HTML templates in this repository frequently omit `aria-label`, `name`, and `required` attributes on form inputs, relying completely on non-accessible `placeholder` attributes. This breaks accessibility, removes helpful inline browser validation, and breaks form submissions that rely on the `name` attribute (like formsubmit.co).
+**Action:** When working on or reviewing HTML forms in this codebase, explicitly ensure all inputs have a `name`, a proper `aria-label` (if an explicit `<label>` element is missing), and a `required` attribute if the field must not be empty.
