@@ -1,0 +1,3 @@
+## 2024-05-29 - Form Markup Missing Accessibility and Functionality Attributes
+**Learning:** Base HTML templates often lack critical form attributes (`name`, `aria-label`, `required`), relying purely on non-accessible `placeholder` attributes. This causes screen readers to misinterpret inputs, allows empty submissions, and prevents data from actually being sent via form handlers like `formsubmit.co` (which requires the `name` attribute).
+**Action:** When modifying forms in this repository, explicitly audit and add `aria-label` (for screen reader accessibility), `name` (for submission data mapping), and `required` (for client-side validation) attributes to all input and textarea fields.
