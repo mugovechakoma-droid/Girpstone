@@ -1,0 +1,3 @@
+## 2024-06-03 - Missing Accessibility and Security Attributes on Standalone Icons
+**Learning:** In this codebase, standalone icons (like the floating WhatsApp button) often lack the `aria-label` attribute, making them inaccessible to screen readers. Additionally, target="_blank" links commonly lack `rel="noopener noreferrer"`, introducing a Reverse Tabnabbing vulnerability. The inner `<i>` tags for FontAwesome icons also lack `aria-hidden="true"`, causing redundant announcements.
+**Action:** When adding or auditing standalone icons or links opening in new tabs, ensure `aria-label` is explicitly set on the container, `rel="noopener noreferrer"` is added for external links, and `aria-hidden="true"` is set on the decorative icon element itself.
