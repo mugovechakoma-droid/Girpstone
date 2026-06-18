@@ -1,0 +1,3 @@
+## 2024-05-18 - Missing Form Accessibility and Functionality Attributes
+**Learning:** Found that base HTML templates often rely purely on `placeholder` attributes for form fields, omitting `name`, `aria-label`, and `required` attributes. This breaks functionality for services like `formsubmit.co` (which require `name`) and hurts screen reader accessibility.
+**Action:** When working on HTML forms, especially those lacking explicit `<label>` tags, ensure `name`, `aria-label`, and `required` attributes are added to all inputs and textareas to guarantee both accessibility and form submission functionality.
