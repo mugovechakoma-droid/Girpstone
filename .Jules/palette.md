@@ -1,0 +1,3 @@
+## 2024-05-18 - Form Input Accessibility and Submission Attributes
+**Learning:** Found that basic HTML templates often use pure `placeholder` attributes for form inputs, completely omitting `name`, `aria-label`, and `required`. This not only breaks screen reader accessibility (no labels) but also breaks functional submission endpoints (like `formsubmit.co`) that rely on the `name` attribute to parse POST data.
+**Action:** When auditing forms, proactively check that inputs have `name`, `aria-label` (if explicit `<label>` is missing), and `required` attributes to ensure both functional data submission and baseline accessibility.
