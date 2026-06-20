@@ -1,0 +1,3 @@
+## 2026-06-20 - Form Accessibility and Functionality Attributes
+**Learning:** Discovered a pattern where forms in this project lack essential attributes like `aria-label`, `name`, and `required`, relying solely on non-accessible `placeholder` attributes. The `name` attribute is particularly critical for forms using external submission services like `formsubmit.co` to capture data correctly.
+**Action:** When updating or creating forms, ensure explicit `aria-label` (or associated `<label>`s), `name`, and `required` attributes are included for inputs and textareas to ensure both screen reader accessibility and functional data submission.
