@@ -1,0 +1,3 @@
+## 2026-07-01 - Form Accessibility and UX Improvements
+**Learning:** HTML forms in this project frequently lack structural functionality and accessibility metadata (missing `name`, `required`, and `aria-label` attributes), heavily relying on visual `placeholder` text alone. Furthermore, email inputs are sometimes configured with `type="text"`, preventing native browser validation and mobile keyboard optimization.
+**Action:** Always ensure that form inputs have explict `name` attributes for submission handling, `required` attributes for basic validation, and `aria-label` for screen reader accessibility, especially when visible `<label>` elements are absent. Ensure email fields use `type="email"`.
