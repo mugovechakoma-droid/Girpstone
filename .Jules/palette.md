@@ -1,0 +1,3 @@
+## 2026-07-03 - Form Accessibility and Functional Requirements
+**Learning:** Base HTML templates often rely solely on non-accessible visual `placeholder` attributes instead of using explicit `aria-label` or `<label>` elements, leading to screen readers failing to identify the inputs. Additionally, form elements often lack the functionally necessary `name` attributes required for external processors like formsubmit.co.
+**Action:** When modifying or reviewing forms in this repository, explicitly enforce the inclusion of `aria-label`, `name`, and `required` attributes to ensure both functional form submission and screen-reader accessibility.
