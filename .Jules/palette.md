@@ -1,0 +1,3 @@
+## 2024-05-18 - Accessibility and Security for Icon-Only Links
+**Learning:** Icon-only links (like floating social buttons) present an accessibility barrier when they lack an `aria-label`, as screen readers cannot announce their purpose. Furthermore, the nested decorative icon elements should have `aria-hidden="true"` to prevent redundant announcements. Lastly, links opening in new tabs (`target="_blank"`) are vulnerable to reverse tabnabbing unless `rel="noopener noreferrer"` is included.
+**Action:** Always add an explicit `aria-label` to standalone icon links/buttons. Add `aria-hidden="true"` to child `<i>` or decorative icon tags inside them. Always include `rel="noopener noreferrer"` when using `target="_blank"`.
