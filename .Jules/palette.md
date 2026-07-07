@@ -1,0 +1,3 @@
+## 2024-05-24 - Form Accessibility and Functionality Pattern
+**Learning:** Many base HTML templates rely purely on `placeholder` attributes for forms. This breaks accessibility for screen readers (which expect explicit `aria-label` or `label` elements) and functionality for external submission tools like `formsubmit.co` (which require the `name` attribute to map field data). Without the `required` attribute, empty forms can also be submitted.
+**Action:** When updating forms across this site, explicitly add `aria-label`, `name`, and `required` attributes to `input` and `textarea` elements if they are missing. Use `type="email"` for email fields.
